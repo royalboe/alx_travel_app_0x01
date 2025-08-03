@@ -13,3 +13,5 @@ dist/
 downloads/
 eggs/
 eggs-info/
+.idea/
+.vscode/
