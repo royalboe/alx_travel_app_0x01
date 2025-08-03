@@ -1,5 +1,5 @@
 from .views import ListingViewSet, BookingViewSet
-from rest_framework_nested import routers
+from rest_framework import routers
 
 router = routers.DefaultRouter()
 router.register('listings', ListingViewSet)
